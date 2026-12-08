@@ -44,6 +44,8 @@ main {
     align-items: center;
     background-color: #ceb3f2;
 }
+main h1{
+    margin: 0;
 
 main h1 {
     font-size: 40px;
