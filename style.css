@@ -6,7 +6,7 @@ body, html{
 header{
     width:100vw;
     height:20%;
-    background-color: aquamarine;
+    background-color: #b388eb;
     display:flex;
     padding:10px;
     justify-content: center;
@@ -26,16 +26,15 @@ header img{
 .headercontainer nav{
     display: flex;
     gap:30px;
-    
 }
 .headercontainer nav a{
     text-decoration: none;
-
 }
 main{
     display: flex;
     flex-direction: column;
     align-items: center;
+    background-color: #ceb3f2;
 }
 main h1{
     margin: 0;
